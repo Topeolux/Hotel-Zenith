@@ -1,0 +1,7 @@
+{
+  "name": "Zenith Hotel Management Suite",
+  "description": "A comprehensive hotel management and administration application to streamline all hotel operations, from room bookings and inventory management to financial tracking and guest services. Features a role-based interface with a dashboard, detailed reporting, and invoice generation.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
